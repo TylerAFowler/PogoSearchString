@@ -2,13 +2,13 @@
  "schemaVersion": 1,
  "pipelineVersion": 2,
  "dataFile": "data.json",
- "dataSha256": "9ccac0e62b01bf8c541518f0aaa3d177fc03d82ccb7a4a7d69fd39f056cf1b78",
- "dataBytes": 208004,
+ "dataSha256": "a6dee452027982a51f4243721db9517332251fa3547cf99eca85dffbcdd76b0b",
+ "dataBytes": 208048,
  "statsHash": "374bff406d8d4722403f90af09f4126691b03b235af5d093b58f8f3c894f8bea",
  "sources": {
   "pvpoke": {
-   "sha": "797820327642f49deb8e9706492090ccac680bc7",
-   "date": "2026-11-24T16:02:44Z"
+   "sha": "9aa4d58b263712af45df0379155dae09197070bb",
+   "date": "2026-12-01T23:21:12Z"
   },
   "pokeminers": {
    "sha": "8e227be44f288d34463e23bf04e9b564d3c16f79",
@@ -17,9 +17,9 @@
  },
  "counts": {
   "species": 1206,
-  "released": 1075,
+  "released": 1076,
   "ranked_little": 168,
-  "ranked_great": 1156,
+  "ranked_great": 1157,
   "ranked_ultra": 853,
   "ranked_master": 410
  },
@@ -39,5 +39,5 @@
   "base stats of sliggoo_hisuian {'atk': 153, 'def': 190, 'hp': 151} not found in the Game Master",
   "base stats of goodra_hisuian {'atk': 211, 'def': 255, 'hp': 190} not found in the Game Master"
  ],
- "generatedAt": "2026-11-21T14:41:35Z"
+ "generatedAt": "2026-12-02T02:37:20Z"
 }
