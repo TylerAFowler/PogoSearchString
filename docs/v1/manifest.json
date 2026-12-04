@@ -2,13 +2,13 @@
  "schemaVersion": 1,
  "pipelineVersion": 2,
  "dataFile": "data.json",
- "dataSha256": "a6dee452027982a51f4243721db9517332251fa3547cf99eca85dffbcdd76b0b",
+ "dataSha256": "39428d238e7b3fb16c75f4f5a09a767292db1eade5eae57000ce43163a51898a",
  "dataBytes": 208048,
  "statsHash": "374bff406d8d4722403f90af09f4126691b03b235af5d093b58f8f3c894f8bea",
  "sources": {
   "pvpoke": {
-   "sha": "9aa4d58b263712af45df0379155dae09197070bb",
-   "date": "2026-12-01T23:21:12Z"
+   "sha": "25cfce538f253dd0acbd01499be9782363546fbf",
+   "date": "2026-12-03T16:12:46Z"
   },
   "pokeminers": {
    "sha": "8e227be44f288d34463e23bf04e9b564d3c16f79",
@@ -39,5 +39,5 @@
   "base stats of sliggoo_hisuian {'atk': 153, 'def': 190, 'hp': 151} not found in the Game Master",
   "base stats of goodra_hisuian {'atk': 211, 'def': 255, 'hp': 190} not found in the Game Master"
  ],
- "generatedAt": "2026-12-02T02:37:20Z"
+ "generatedAt": "2026-12-04T14:53:58Z"
 }
